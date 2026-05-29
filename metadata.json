@@ -1,0 +1,6 @@
+{
+  "name": "Delka Pro League",
+  "description": "Un jeu de football tactique complet avec 30 équipes. Dirigez votre équipe en temps réel avec des commandes tactiques, ou simulez une compétition complète à 30 équipes !",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
